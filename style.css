@@ -38,3 +38,50 @@ body
 .nav-links a:hover {
     color: #8B5CF6;
 }
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: #F8FAFC;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* Hamburger Button */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: #F8FAFC;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* Mobile Responsive Design */
+@media screen and (max-width: 768px) {
+
+    .navbar {
+        position: relative;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: #1B2638;
+        padding: 20px;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+}
